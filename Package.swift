@@ -3,8 +3,8 @@
 
 import PackageDescription
 
-let mapsindoorsVersion = Version("4.26.0")
-let checksum = "84216180d4e0c22d2132d89ceab75ddd37b4703a90805bf9307cc11181e35f95"
+let mapsindoorsVersion = Version("4.26.1")
+let checksum = "43223030ae97f3c253ebdc9d7b9990f729159f9e61ccb7a34ef55c96cae800e3"
 
 let package = Package(
     name: "MapsIndoorsCore",
